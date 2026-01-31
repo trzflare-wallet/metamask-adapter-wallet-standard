@@ -234,7 +234,7 @@ module.exports = {
         ecmaFeatures: { jsx: true },
         ecmaVersion: 2021,
         sourceType: 'module',
-        project: './tsconfig.json',
+        trezoa: './tsconfig.json',
         requireConfigFile: false
       },
       plugins: ['@typescript-eslint'],

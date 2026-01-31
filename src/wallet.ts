@@ -1,9 +1,9 @@
-import { WalletNotConnectedError } from '@solana/wallet-adapter-base';
+import { WalletNotConnectedError } from '@trezoa/wallet-adapter-base';
 import {
   SOLANA_DEVNET_CHAIN,
   SOLANA_MAINNET_CHAIN,
   SOLANA_TESTNET_CHAIN
-} from '@solana/wallet-standard-chains';
+} from '@trezoa/wallet-standard-chains';
 import {
   SolanaSignAndSendTransaction,
   type SolanaSignAndSendTransactionFeature,
@@ -14,8 +14,8 @@ import {
   SolanaSignTransaction,
   type SolanaSignTransactionFeature,
   type SolanaSignTransactionMethod
-} from '@solana/wallet-standard-features';
-import type { default as SolflareMetaMask } from '@solflare-wallet/metamask-sdk';
+} from '@trezoa/wallet-standard-features';
+import type { default as SolflareMetaMask } from '@trzflare-wallet/metamask-sdk';
 import type { Wallet } from '@wallet-standard/base';
 import {
   StandardConnect,
@@ -119,7 +119,7 @@ export class SolflareMetaMaskWallet implements Wallet {
     if (!this.#solflareMetaMask) {
       let SolflareMetaMaskClass: typeof SolflareMetaMask;
       try {
-        SolflareMetaMaskClass = (await import('@solflare-wallet/metamask-sdk')).default;
+        SolflareMetaMaskClass = (await import('@trzflare-wallet/metamask-sdk')).default;
       } catch (error: any) {
         throw new Error('Unable to load Solflare MetaMask SDK');
       }

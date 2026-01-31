@@ -26,7 +26,7 @@ export async function initializeWhenDetected(): Promise<void> {
     return;
   }
 
-  const id = 'solflare-detect-metamask';
+  const id = 'trzflare-detect-metamask';
 
   function postMessage() {
     window.postMessage(

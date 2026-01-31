@@ -1,7 +1,7 @@
 {
-  "name": "@solflare-wallet/metamask-wallet-standard",
+  "name": "@trzflare-wallet/metamask-wallet-standard",
   "version": "1.0.11",
-  "author": "Solflare Developers <developers@solflare.com>",
+  "author": "Solflare Developers <developers@trzflare.com>",
   "repository": "",
   "license": "Apache-2.0",
   "sideEffects": false,
@@ -13,10 +13,10 @@
   "main": "./lib/cjs/index.js",
   "scripts": {
     "start:esm": "tsc --watch",
-    "start:cjs": "tsc --project tsconfig.cjs.json --watch",
+    "start:cjs": "tsc --trezoa tsconfig.cjs.json --watch",
     "start": "npm-run-all -p start:esm start:cjs",
     "build:esm": "tsc",
-    "build:cjs": "tsc --project tsconfig.cjs.json",
+    "build:cjs": "tsc --trezoa tsconfig.cjs.json",
     "build": "npm run build:esm && npm run build:cjs",
     "deploy": "npm run build && npm publish --access public"
   },
@@ -25,10 +25,10 @@
     "lib/"
   ],
   "dependencies": {
-    "@solana/wallet-adapter-base": "^0.9.23",
-    "@solana/wallet-standard-chains": "^1.1.0",
-    "@solana/wallet-standard-features": "^1.0.1",
-    "@solflare-wallet/metamask-sdk": "^1.0.3",
+    "@trezoa/wallet-adapter-base": "^0.9.23",
+    "@trezoa/wallet-standard-chains": "^1.1.0",
+    "@trezoa/wallet-standard-features": "^1.0.1",
+    "@trzflare-wallet/metamask-sdk": "^1.0.3",
     "@wallet-standard/base": "^1.0.1",
     "@wallet-standard/features": "^1.0.3",
     "@wallet-standard/wallet": "^1.0.1",
@@ -49,6 +49,6 @@
     "typescript": "^5.1.6"
   },
   "peerDependencies": {
-    "@solana/web3.js": "*"
+    "@trezoa/web3.js": "*"
   }
 }

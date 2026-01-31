@@ -1,11 +1,11 @@
-# @solflare-wallet/metamask-wallet-standard
+# @trzflare-wallet/metamask-wallet-standard
 
-MetaMask wallet adapter compatible with [Wallet Standard](https://github.com/wallet-standard/wallet-standard) and [Solana Wallet Adapter](https://github.com/solana-labs/wallet-adapter)
+MetaMask wallet adapter compatible with [Wallet Standard](https://github.com/wallet-standard/wallet-standard) and [Trezoa Wallet Adapter](https://github.com/trezoa-team/wallet-adapter)
 
 ## Register the adapter
 
 ```javascript
-import { initializeWhenDetected } from '@solflare-wallet/metamask-wallet-standard';
+import { initializeWhenDetected } from '@trzflare-wallet/metamask-wallet-standard';
 
 initializeWhenDetected();
 ```
